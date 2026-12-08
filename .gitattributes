@@ -1,0 +1,4 @@
+* text=auto
+*.bat text eol=crlf
+# third-party bundles: keep byte-for-byte
+vendor/*.js -text -diff linguist-vendored

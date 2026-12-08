@@ -1,0 +1,17 @@
+Third-party components bundled with this editor
+================================================
+
+pdf.js 3.11.174 (pdf.min.js, pdf.worker.min.js)
+  Copyright Mozilla Foundation. Apache License 2.0. https://github.com/mozilla/pdf.js
+
+pdf-lib 1.17.1 (pdf-lib.min.js)
+  Copyright Andrew Dillon. MIT License. https://github.com/Hopding/pdf-lib
+
+@pdf-lib/fontkit 1.1.1 (fontkit.umd.min.js)
+  Copyright Devon Govett / Andrew Dillon. MIT License. https://github.com/Hopding/fontkit
+
+Fonts embedded in fonts.js (all SIL Open Font License 1.1, https://openfontlicense.org):
+  Heebo (Regular/Bold static instances): Copyright The Heebo Project Authors
+  David Libre: Copyright The David Libre Project Authors
+  Amatic SC: Copyright The Amatic SC Project Authors
+  Great Vibes: Copyright The Great Vibes Project Authors

@@ -1,0 +1,6 @@
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+node_modules/
